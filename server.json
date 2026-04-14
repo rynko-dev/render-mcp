@@ -1,0 +1,16 @@
+{
+  "name": "io.rynko/render",
+  "description": "Deterministic PDF and Excel document generation from JSON templates. Native layout pipeline, native layout pipeline, no Puppeteer.",
+  "repository": {
+    "url": "https://github.com/rynko-dev/render-mcp",
+    "source": "github"
+  },
+  "homepage": "https://rynko.dev",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://api.rynko.dev/api/mcp-documents"
+    }
+  ]
+}

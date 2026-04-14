@@ -1,0 +1,6 @@
+name: "Rynko Render"
+description: "Deterministic PDF and Excel document generation from JSON templates. Native layout pipeline, native layout pipeline, no Puppeteer."
+icon: "icon.png"
+startCommand:
+  type: "http"
+  remoteUrl: "https://api.rynko.dev/api/mcp-documents"
