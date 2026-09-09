@@ -66,7 +66,7 @@ See [tools.md](./tools.md) for the full list.
 
 ## Pricing
 
-Free tier available. Flow: 500 runs/month, 3 gates. Render: pay-as-you-go credit packs or recurring Render Packs. See [rynko.dev/pricing](https://rynko.dev/pricing) for details.
+Free tier available: 50 documents/month and 1 reporting agent. Paid plans bundle more documents and agents, with credit packs and Render Packs for extra throughput. See [rynko.dev/pricing](https://rynko.dev/pricing) for details.
 
 ## Documentation
 
